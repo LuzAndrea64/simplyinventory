@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+:root {
+  --primary-color: #3b82f6;
+  --primary-color-dark: #2563eb;
+  --secondary-color: #6b7280;
+  --secondary-color-dark: #4b5563;
+}
+
+#root {
+  @apply max-h-[88vh];
+  @apply min-w-[80rem] mx-auto;
+  @apply scroll-smooth;
+  @apply overflow-y-auto;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply text-2xl font-semibold;
+  @apply mb-2;
+  @apply text-gray-800;
+  
+}
+
+h1 {
+  @apply text-3xl;
+}
+
+h2 {
+  @apply text-2xl;
+}
+
+h3 {
+  @apply text-xl;
+}
+
+h4 {
+  @apply text-lg;
+}
+
+h5 {
+  @apply text-base;
+}
+
+h6 {
+  @apply text-sm;
+}
+p {
+  @apply leading-relaxed;
+  @apply text-gray-600;
+  @apply mt-1;
+}
+.btn-primary {
+  @apply bg-[var(--primary-color)] text-white px-4 py-2 rounded hover:bg-[var(--primary-color-dark)];
+  @apply transition-colors duration-200;
+  @apply shadow-md hover:shadow-lg;
+  &:hover {
+    @apply bg-[var(--primary-color-dark)];
+    @apply shadow-lg;
+  }
+}
+
+.btn-secondary {
+  @apply bg-[var(--secondary-color)] text-white px-4 py-2 rounded hover:bg-[var(--secondary-color-dark)];
+  @apply transition-colors duration-200;
+  @apply shadow-md hover:shadow-lg;
+  &:hover {
+    @apply bg-[var(--secondary-color-dark)];
+    @apply shadow-lg;
+  }
+}
+
+.input {
+  @apply px-3 py-2 border border-gray-300 rounded-md focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+  @apply bg-white;
+  @apply text-gray-800;
+  @apply placeholder-gray-400;
+}
+
+body {
+  @apply bg-gray-100;
+  @apply text-gray-800;
+  
+  @apply min-h-screen;
+  @apply flex flex-col items-center justify-center;
+  font-family: 'Inter', sans-serif;
+}
